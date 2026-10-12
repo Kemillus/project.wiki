@@ -1,1 +1,7 @@
-Welcome to the project wiki!
+## Навигация по проекту
+- [Идеи проектов](Ideas)
+- [Оценка идей](Evaluation)
+- [Концепция выбранного проекта](Concept)
+- [Заинтересованные стороны](Stakeholders)
+- [Команда и роли (Team)](Team)
+- [Процесс разработки (Development)](Development)
