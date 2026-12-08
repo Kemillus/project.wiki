@@ -39,8 +39,3 @@
    ```[cite: 13]
 
 ---
-
-### Что отправить преподавателю в ответ на лабораторную работу
-1. Ссылку на репозиторий: `[https://github.com/Kemillus/project](https://github.com/Kemillus/project)`[cite: 13]
-2. Публичную ссылку на сайт документации: `[https://kemillus.github.io/project/](https://kemillus.github.io/project/)`[cite: 13]
-3. Ссылку на Wiki-страницу `Pages`: `[https://github.com/Kemillus/project/wiki/Pages](https://github.com/Kemillus/project/wiki/Pages)`[cite: 13]
