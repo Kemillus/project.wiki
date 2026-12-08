@@ -2,7 +2,7 @@
 
 ## 1. Ссылки
 * **Публичный сайт документации:** [https://kemillus.github.io/project/](https://kemillus.github.io/project/)
-* **Пример успешного (зелёного) прогона CI/CD в Actions:** [Deploy docs to GitHub Pages](https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/)
+* **Пример успешного (зелёного) прогона CI/CD в Actions:** [Deploy docs to GitHub Pages](https://github.com/Kemillus/project/actions/runs/47871297344/job/146824741270)
 * **Исходный код workflow:** [`.github/workflows/pages.yml`](https://github.com/Kemillus/project/blob/main/.github/workflows/pages.yml)
 
 ## 2. Структура пользовательской документации (`docs/`)
